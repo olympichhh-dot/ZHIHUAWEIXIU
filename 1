@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>售后服务支持</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 30px 0;
+            background: linear-gradient(135deg, #1e88e5, #0d47a1);
+            color: white;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        h1 {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+        
+        .subtitle {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+        
+        .card h2 {
+            color: #1e88e5;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .contact-options {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .contact-btn {
+            flex: 1;
+            min-width: 150px;
+            padding: 15px;
+            text-align: center;
+            background: #1e88e5;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        
+        .contact-btn:hover {
+            background: #1565c0;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+        }
+        
+        .contact-btn.phone {
+            background: #4caf50;
+        }
+        
+        .contact-btn.phone:hover {
+            background: #388e3c;
+        }
+        
+        .contact-btn.chat {
+            background: #ff9800;
+        }
+        
+        .contact-btn.chat:hover {
+            background: #f57c00;
+        }
+        
+        .faq-item {
+            margin-bottom: 15px;
+            border-left: 3px solid #1e88e5;
+            padding-left: 15px;
+        }
+        
+        .faq-question {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .faq-answer {
+            color: #666;
+        }
+        
+        form {
+            display: grid;
+            gap: 15px;
+        }
+        
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        label {
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+        
+        input, select, textarea {
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+        
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        
+        .submit-btn {
+            background: #1e88e5;
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        
+        .submit-btn:hover {
+            background: #1565c0;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #777;
+            font-size: 14px;
+        }
+        
+        @media (max-width: 600px) {
+            .contact-options {
+                flex-direction: column;
+            }
+            
+            .contact-btn {
+                min-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">您的公司名称</div>
+            <h1>售后服务支持</h1>
+            <p class="subtitle">我们随时为您解决产品使用中的问题</p>
+        </header>
+        
+        <div class="card">
+            <h2>快速联系</h2>
+            <p>请选择以下方式联系我们，我们将尽快为您解决问题</p>
+            
+            <div class="contact-options">
+                <a href="tel:400-123-4567" class="contact-btn phone">
+                    <i class="fas fa-phone"></i> 电话支持
+                </a>
+                <a href="#" class="contact-btn chat" id="startChat">
+                    <i class="fas fa-comments"></i> 在线客服
+                </a>
+                <a href="mailto:support@yourcompany.com" class="contact-btn">
+                    <i class="fas fa-envelope"></i> 邮件支持
+                </a>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2>常见问题</h2>
+            <div class="faq-item">
+                <div class="faq-question">Q: 设备无法开机怎么办？</div>
+                <div class="faq-answer">A: 请检查电源连接是否正常，尝试长按电源键10秒以上强制重启。</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Q: 设备运行缓慢如何解决？</div>
+                <div class="faq-answer">A: 请尝试清理缓存，关闭不必要的后台应用，或恢复出厂设置。</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Q: 如何更新设备固件？</div>
+                <div class="faq-answer">A: 进入设置菜单，选择"系统更新"，按照提示完成更新。</div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2>提交维修请求</h2>
+            <form id="serviceForm">
+                <div class="form-group">
+                    <label for="name">姓名</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">联系电话</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="product">产品型号</label>
+                    <input type="text" id="product" name="product" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="issue">问题描述</label>
+                    <textarea id="issue" name="issue" placeholder="请详细描述您遇到的问题..." required></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">提交维修请求</button>
+            </form>
+        </div>
+        
+        <footer>
+            <p>© 2023 您的公司名称 版权所有</p>
+            <p>服务时间: 周一至周五 9:00-18:00</p>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('serviceForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('维修请求已提交，我们的客服人员将在24小时内联系您！');
+            this.reset();
+        });
+        
+        document.getElementById('startChat').addEventListener('click', function(e) {
+            e.preventDefault();
+            alert('在线客服功能即将开启，目前请使用电话或邮件联系我们。');
+        });
+    </script>
+</body>
+</html>
